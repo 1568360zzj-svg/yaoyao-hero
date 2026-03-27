@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新手引导系统测试</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 32px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .status {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .status.success {
+            color: #28a745;
+        }
+
+        .status.error {
+            color: #dc3545;
+        }
+
+        .status.info {
+            color: #17a2b8;
+        }
+
+        .status-icon {
+            margin-right: 10px;
+            font-size: 20px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #c82333;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(220, 53, 69, 0.4);
+        }
+
+        .btn-success {
+            background: #28a745;
+            color: white;
+        }
+
+        .btn-success:hover {
+            background: #218838;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+        }
+
+        .instructions {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        .instructions h3 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+
+        .instructions ol {
+            margin-left: 20px;
+            color: #856404;
+        }
+
+        .instructions li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            margin-top: 10px;
+            overflow-x: auto;
+        }
+
+        .game-link {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .game-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        #log {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            max-height: 200px;
+            overflow-y: auto;
+            margin-top: 15px;
+        }
+
+        .log-entry {
+            margin-bottom: 5px;
+            padding: 3px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        .log-entry.success {
+            color: #4ec9b0;
+        }
+
+        .log-entry.error {
+            color: #f48771;
+        }
+
+        .log-entry.info {
+            color: #9cdcfe;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 新手引导系统测试</h1>
+
+        <div class="section">
+            <h2>📊 当前状态</h2>
+            <div id="status-container">
+                <div class="status info">
+                    <span class="status-icon">ℹ️</span>
+                    <span>正在检查引导状态...</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔧 测试操作</h2>
+            <div class="button-group">
+                <button class="btn-danger" onclick="clearGuideState()">清除引导状态</button>
+                <button class="btn-primary" onclick="checkGuideState()">检查引导状态</button>
+                <button class="btn-success" onclick="openGame()">打开游戏</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📝 测试日志</h2>
+            <div id="log"></div>
+        </div>
+
+        <div class="instructions">
+            <h3>📋 测试步骤说明</h3>
+            <ol>
+                <li>点击"清除引导状态"按钮，清除 localStorage 中的引导完成状态</li>
+                <li>点击"打开游戏"按钮，进入游戏页面</li>
+                <li>观察 MenuScene 是否触发新手引导（应该看到引导遮罩和高亮区域）</li>
+                <li>点击引导遮罩或"跳过"按钮，完成引导流程</li>
+                <li>返回此页面，点击"检查引导状态"验证引导是否已标记为完成</li>
+                <li>再次打开游戏，验证引导不再触发</li>
+            </ol>
+        </div>
+
+        <div class="instructions">
+            <h3>🎯 测试要点</h3>
+            <ul>
+                <li>引导是否正常触发（进入 MenuScene 后立即显示）</li>
+                <li>引导步骤是否正确显示（11个步骤，包含骰子、攻击、重掷等说明）</li>
+                <li>引导完成后是否正确标记（localStorage 中 guide_1_1 为 true）</li>
+                <li>引导完成后刷新页面是否不再触发</li>
+            </ul>
+        </div>
+
+        <a href="http://localhost:3003/" class="game-link" target="_blank">🚀 直接打开游戏</a>
+    </div>
+
+    <script>
+        const STORAGE_KEY = 'guide_completion_state';
+
+        function log(message, type = 'info') {
+            const logContainer = document.getElementById('log');
+            const entry = document.createElement('div');
+            entry.className = `log-entry ${type}`;
+            const timestamp = new Date().toLocaleTimeString();
+            entry.textContent = `[${timestamp}] ${message}`;
+            logContainer.appendChild(entry);
+            logContainer.scrollTop = logContainer.scrollHeight;
+        }
+
+        function updateStatus(message, type = 'info') {
+            const container = document.getElementById('status-container');
+            const icon = type === 'success' ? '✅' : type === 'error' ? '❌' : 'ℹ️';
+            container.innerHTML = `
+                <div class="status ${type}">
+                    <span class="status-icon">${icon}</span>
+                    <span>${message}</span>
+                </div>
+            `;
+        }
+
+        function clearGuideState() {
+            try {
+                localStorage.removeItem(STORAGE_KEY);
+                log('引导状态已清除', 'success');
+                updateStatus('引导状态已清除', 'success');
+                checkGuideState();
+            } catch (error) {
+                log(`清除引导状态失败: ${error.message}`, 'error');
+                updateStatus('清除引导状态失败', 'error');
+            }
+        }
+
+        function checkGuideState() {
+            try {
+                const savedState = localStorage.getItem(STORAGE_KEY);
+                if (savedState === null) {
+                    log('引导状态：未设置（将触发新手引导）', 'info');
+                    updateStatus('引导状态：未设置（将触发新手引导）', 'info');
+                } else {
+                    const state = JSON.parse(savedState);
+                    log(`引导状态：${JSON.stringify(state, null, 2)}`, 'info');
+
+                    if (state.guide_1_1) {
+                        updateStatus('1-1关卡引导已完成（不会触发）', 'success');
+                        log('1-1关卡引导已完成，不会再次触发', 'success');
+                    } else {
+                        updateStatus('1-1关卡引导未完成（将触发）', 'info');
+                        log('1-1关卡引导未完成，将触发新手引导', 'info');
+                    }
+                }
+            } catch (error) {
+                log(`检查引导状态失败: ${error.message}`, 'error');
+                updateStatus('检查引导状态失败', 'error');
+            }
+        }
+
+        function openGame() {
+            log('正在打开游戏...', 'info');
+            window.open('http://localhost:3003/', '_blank');
+        }
+
+        // 页面加载时自动检查状态
+        window.addEventListener('load', () => {
+            log('测试页面已加载', 'success');
+            checkGuideState();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+[
+  {
+    "pattern_id": "pair",
+    "pattern_name": "对子",
+    "pattern_type": "BASIC",
+    "description": "任意2个骰子点数相同",
+    "icon": "pattern_pair",
+    "required_dice": 2,
+    "damage_multiplier": 1.2,
+    "effect": "NONE",
+    "rarity": "COMMON"
+  },
+  {
+    "pattern_id": "two_pair",
+    "pattern_name": "两对",
+    "pattern_type": "BASIC",
+    "description": "两组2个骰子点数相同",
+    "icon": "pattern_two_pair",
+    "required_dice": 4,
+    "damage_multiplier": 1.5,
+    "effect": "NONE",
+    "rarity": "UNCOMMON"
+  },
+  {
+    "pattern_id": "three_of_a_kind",
+    "pattern_name": "三条",
+    "pattern_type": "BASIC",
+    "description": "任意3个骰子点数相同",
+    "icon": "pattern_three_of_a_kind",
+    "required_dice": 3,
+    "damage_multiplier": 1.5,
+    "effect": "NONE",
+    "rarity": "UNCOMMON"
+  },
+  {
+    "pattern_id": "straight",
+    "pattern_name": "顺子",
+    "pattern_type": "BASIC",
+    "description": "3个连续点数的骰子",
+    "icon": "pattern_straight",
+    "required_dice": 3,
+    "damage_multiplier": 1.3,
+    "effect": "NONE",
+    "rarity": "UNCOMMON"
+  },
+  {
+    "pattern_id": "full_house",
+    "pattern_name": "葫芦",
+    "pattern_type": "ADVANCED",
+    "description": "3个相同点数+2个相同点数",
+    "icon": "pattern_full_house",
+    "required_dice": 5,
+    "damage_multiplier": 2.0,
+    "effect": "NONE",
+    "rarity": "RARE"
+  },
+  {
+    "pattern_id": "four_of_a_kind",
+    "pattern_name": "四条",
+    "pattern_type": "ADVANCED",
+    "description": "任意4个骰子点数相同",
+    "icon": "pattern_four_of_a_kind",
+    "required_dice": 4,
+    "damage_multiplier": 2.0,
+    "effect": "NONE",
+    "rarity": "RARE"
+  },
+  {
+    "pattern_id": "five_of_a_kind",
+    "pattern_name": "五条",
+    "pattern_type": "ADVANCED",
+    "description": "任意5个骰子点数相同",
+    "icon": "pattern_five_of_a_kind",
+    "required_dice": 5,
+    "damage_multiplier": 2.5,
+    "effect": "NONE",
+    "rarity": "EPIC"
+  },
+  {
+    "pattern_id": "all_ones",
+    "pattern_name": "全一",
+    "pattern_type": "SPECIAL",
+    "description": "所有骰子都是1点",
+    "icon": "pattern_all_ones",
+    "required_dice": 6,
+    "damage_multiplier": 1.0,
+    "effect": "HEAL",
+    "effect_value": 20,
+    "rarity": "EPIC"
+  },
+  {
+    "pattern_id": "all_sixes",
+    "pattern_name": "全六",
+    "pattern_type": "SPECIAL",
+    "description": "所有骰子都是6点",
+    "icon": "pattern_all_sixes",
+    "required_dice": 6,
+    "damage_multiplier": 3.0,
+    "effect": "CRITICAL",
+    "effect_value": 2.0,
+    "rarity": "LEGENDARY"
+  },
+  {
+    "pattern_id": "six_of_a_kind",
+    "pattern_name": "豹子",
+    "pattern_type": "SPECIAL",
+    "description": "所有6个骰子点数相同",
+    "icon": "pattern_six_of_a_kind",
+    "required_dice": 6,
+    "damage_multiplier": 3.5,
+    "effect": "NONE",
+    "rarity": "LEGENDARY"
+  },
+  {
+    "pattern_id": "lucky_seven",
+    "pattern_name": "幸运七",
+    "pattern_type": "SPECIAL",
+    "description": "骰子点数总和为7",
+    "icon": "pattern_lucky_seven",
+    "required_dice": 2,
+    "damage_multiplier": 1.5,
+    "effect": "GOLD_BONUS",
+    "effect_value": 10,
+    "rarity": "RARE"
+  }
+]

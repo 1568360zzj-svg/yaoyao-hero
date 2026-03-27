@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head><title>Test</title></head>
+<body>
+<div id="game-container"><div id="loading">加载中...</div></div>
+<script type="module">
+import Phaser from '/node_modules/.vite/deps/phaser.js?v=b05cba1a'
+
+console.log('Phaser loaded:', Phaser.VERSION)
+
+class TestScene extends Phaser.Scene {
+  constructor() { super('TestScene') }
+  create() {
+    document.getElementById('loading').style.display = 'none'
+    this.add.text(375, 667, 'Phaser OK!', { fontSize: '48px', color: '#00ff00' }).setOrigin(0.5)
+    console.log('TestScene create() called')
+  }
+}
+
+const game = new Phaser.Game({
+  type: Phaser.AUTO,
+  width: 750,
+  height: 1334,
+  parent: 'game-container',
+  backgroundColor: '#1a1a2e',
+  scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
+  scene: [TestScene]
+})
+console.log('Game created')
+</script>
+</body>
+</html>

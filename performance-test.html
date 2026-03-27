@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>性能测试 - 英雄摇一摇</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #1a1a2e;
+            font-family: 'Microsoft YaHei', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+        }
+        
+        #game-container {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        
+        canvas {
+            display: block;
+            max-width: 100%;
+            max-height: 100%;
+        }
+        
+        #loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #ffffff;
+            font-size: 24px;
+            z-index: 1000;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        
+        #loading.hidden {
+            opacity: 0;
+        }
+
+        #performance-info {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: #00ff00;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 14px;
+            z-index: 1000;
+            pointer-events: none;
+        }
+
+        #test-controls {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: #ffffff;
+            padding: 10px;
+            border-radius: 5px;
+            z-index: 1000;
+        }
+
+        #test-controls button {
+            display: block;
+            margin: 5px 0;
+            padding: 8px 16px;
+            background: #0066cc;
+            color: #ffffff;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        #test-controls button:hover {
+            background: #0088ff;
+        }
+
+        #test-controls button:active {
+            background: #004499;
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container">
+        <div id="loading">加载中...</div>
+    </div>
+    
+    <div id="performance-info">
+        <div>FPS: <span id="fps">--</span></div>
+        <div>内存: <span id="memory">--</span> MB</div>
+        <div>帧时间: <span id="frame-time">--</span> ms</div>
+    </div>
+    
+    <div id="test-controls">
+        <button id="btn-start-test">开始性能测试</button>
+        <button id="btn-test-load">测试加载速度</button>
+        <button id="btn-test-switch">测试场景切换</button>
+        <button id="btn-end-test">结束测试</button>
+    </div>
+
+    <script type="module">
+        import Phaser from 'phaser'
+        import BootScene from '/src/scenes/BootScene.js'
+        import MenuScene from '/src/scenes/MenuScene.js'
+        import BattleScene from '/src/scenes/BattleScene.js'
+        import PerformanceTestScene from '/src/scenes/PerformanceTestScene.js'
+        import { sceneManager } from '/src/managers/SceneManager.js'
+        import { screenManager } from '/src/managers/ScreenManager.js'
+        import { audioManager } from '/src/managers/AudioManager.js'
+        import { GAME_CONFIG } from '/src/config/game.config.js'
+        import { SCREEN_CONFIG } from '/src/config/screen.config.js'
+        import { logger } from '/src/utils/Logger.js'
+
+        // 性能监控变量
+        let fpsHistory = []
+        let frameTimeHistory = []
+        let lastFrameTime = performance.now()
+        let isMonitoring = false
+
+        // 游戏配置
+        const config = {
+            type: Phaser.AUTO,
+            width: SCREEN_CONFIG.DESIGN_WIDTH,
+            height: SCREEN_CONFIG.DESIGN_HEIGHT,
+            parent: 'game-container',
+            backgroundColor: GAME_CONFIG.BACKGROUND_COLOR,
+            scale: GAME_CONFIG.SCALE_CONFIG,
+            physics: GAME_CONFIG.PHYSICS,
+            fps: {
+                target: GAME_CONFIG.FPS,
+                forceSetTimeOut: true,
+                min: 30,
+            },
+            scene: [BootScene, MenuScene, BattleScene, PerformanceTestScene],
+        }
+
+        // 初始化游戏
+        const game = new Phaser.Game(config)
+
+        game.events.once('ready', () => {
+            sceneManager.init(game)
+            screenManager.init(game)
+            audioManager.init(game)
+
+            // 设置按钮事件
+            document.getElementById('btn-start-test').addEventListener('click', () => {
+                game.scene.switch('PerformanceTestScene')
+            })
+
+            document.getElementById('btn-test-load').addEventListener('click', () => {
+                if (game.scene.isActive('PerformanceTestScene')) {
+                    const scene = game.scene.getScene('PerformanceTestScene')
+                    if (scene && scene.testLoadSpeed) {
+                        scene.testLoadSpeed()
+                    }
+                }
+            })
+
+            document.getElementById('btn-test-switch').addEventListener('click', () => {
+                if (game.scene.isActive('PerformanceTestScene')) {
+                    const scene = game.scene.getScene('PerformanceTestScene')
+                    if (scene && scene.testSceneSwitch) {
+                        scene.testSceneSwitch()
+                    }
+                }
+            })
+
+            document.getElementById('btn-end-test').addEventListener('click', () => {
+                if (game.scene.isActive('PerformanceTestScene')) {
+                    const scene = game.scene.getScene('PerformanceTestScene')
+                    if (scene && scene.endPerformanceTest) {
+                        scene.endPerformanceTest()
+                    }
+                }
+            })
+
+            // 开始性能监控
+            startPerformanceMonitoring()
+        })
+
+        // 性能监控函数
+        function startPerformanceMonitoring() {
+            isMonitoring = true
+            monitorPerformance()
+        }
+
+        function monitorPerformance() {
+            if (!isMonitoring) return
+
+            const currentTime = performance.now()
+            const frameTime = currentTime - lastFrameTime
+            lastFrameTime = currentTime
+
+            // 计算FPS
+            const fps = 1000 / frameTime
+
+            // 更新历史记录
+            fpsHistory.push(fps)
+            frameTimeHistory.push(frameTime)
+
+            // 限制历史记录长度
+            if (fpsHistory.length > 60) fpsHistory.shift()
+            if (frameTimeHistory.length > 60) frameTimeHistory.shift()
+
+            // 计算平均值
+            const avgFps = fpsHistory.reduce((a, b) => a + b, 0) / fpsHistory.length
+            const avgFrameTime = frameTimeHistory.reduce((a, b) => a + b, 0) / frameTimeHistory.length
+
+            // 获取内存信息
+            let memoryInfo = { usedJSHeapSize: 0, jsHeapSizeLimit: 100 * 1024 * 1024 }
+            if (performance && performance.memory) {
+                memoryInfo = performance.memory
+            }
+
+            // 更新显示
+            document.getElementById('fps').textContent = avgFps.toFixed(1)
+            document.getElementById('memory').textContent = (memoryInfo.usedJSHeapSize / 1024 / 1024).toFixed(2)
+            document.getElementById('frame-time').textContent = avgFrameTime.toFixed(2)
+
+            // 继续监控
+            requestAnimationFrame(monitorPerformance)
+        }
+
+        // 暴露到全局以便调试
+        window.game = game
+        window.performanceTestResults = null
+
+        console.log('性能测试页面已加载')
+        console.log('点击"开始性能测试"按钮开始测试')
+    </script>
+</body>
+</html>

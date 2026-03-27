@@ -1,0 +1,237 @@
+{
+  "skills": [
+    {
+      "skill_id": "SK001",
+      "skill_name": "骰子诅咒",
+      "skill_type": "DEBUFF",
+      "cooldown": 3,
+      "description": "诅咒玩家的骰子，使其重掷结果只会是1或2",
+      "debuff_type": "DICE_CURSE",
+      "debuff_duration": 2
+    },
+    {
+      "skill_id": "SK004",
+      "skill_name": "战吼",
+      "skill_type": "BUFF",
+      "cooldown": 4,
+      "description": "提升自身攻击力30%",
+      "buff_type": "ATK_UP",
+      "buff_value": 0.3,
+      "buff_duration": 2
+    },
+    {
+      "skill_id": "SK005",
+      "skill_name": "召唤哥布林",
+      "skill_type": "ATTACK",
+      "cooldown": 5,
+      "description": "召唤一只哥布林协助战斗",
+      "damage": 10
+    },
+    {
+      "skill_id": "SK006",
+      "skill_name": "毒液喷吐",
+      "skill_type": "DEBUFF",
+      "cooldown": 3,
+      "description": "喷吐毒液，使玩家每回合受到5点伤害",
+      "debuff_type": "POISON",
+      "debuff_damage": 5,
+      "debuff_duration": 3
+    },
+    {
+      "skill_id": "SK007",
+      "skill_name": "狂暴",
+      "skill_type": "BUFF",
+      "cooldown": 6,
+      "description": "进入狂暴状态，攻击力提升50%",
+      "buff_type": "ATK_UP",
+      "buff_value": 0.5,
+      "buff_duration": 3
+    },
+    {
+      "skill_id": "SK008",
+      "skill_name": "蛛网缠绕",
+      "skill_type": "DEBUFF",
+      "cooldown": 3,
+      "description": "用蛛网缠绕玩家，使其无法重掷",
+      "debuff_type": "ROOT",
+      "debuff_duration": 2
+    },
+    {
+      "skill_id": "SK009",
+      "skill_name": "加固护甲",
+      "skill_type": "BUFF",
+      "cooldown": 4,
+      "description": "提升自身防御力20%",
+      "buff_type": "DEF_UP",
+      "buff_value": 0.2,
+      "buff_duration": 2
+    },
+    {
+      "skill_id": "SK010",
+      "skill_name": "毒刺",
+      "skill_type": "ATTACK",
+      "cooldown": 2,
+      "description": "发射毒刺，造成15点伤害",
+      "damage": 15
+    },
+    {
+      "skill_id": "SK011",
+      "skill_name": "缠绕",
+      "skill_type": "DEBUFF",
+      "cooldown": 3,
+      "description": "用藤蔓缠绕玩家，使其无法重掷",
+      "debuff_type": "ROOT",
+      "debuff_duration": 2
+    },
+    {
+      "skill_id": "SK012",
+      "skill_name": "剧毒",
+      "skill_type": "DEBUFF",
+      "cooldown": 4,
+      "description": "施加剧毒，使玩家每回合受到8点伤害",
+      "debuff_type": "POISON",
+      "debuff_damage": 8,
+      "debuff_duration": 3
+    },
+    {
+      "skill_id": "SK013",
+      "skill_name": "火焰斩",
+      "skill_type": "ATTACK",
+      "cooldown": 2,
+      "description": "挥舞火焰之剑，造成20点伤害",
+      "damage": 20
+    },
+    {
+      "skill_id": "SK014",
+      "skill_name": "燃烧光环",
+      "skill_type": "DEBUFF",
+      "cooldown": 4,
+      "description": "释放燃烧光环，使玩家每回合受到10点伤害",
+      "debuff_type": "BURN",
+      "debuff_damage": 10,
+      "debuff_duration": 3
+    },
+    {
+      "skill_id": "SK015",
+      "skill_name": "烈焰风暴",
+      "skill_type": "ATTACK",
+      "cooldown": 5,
+      "description": "召唤烈焰风暴，造成25点伤害",
+      "damage": 25
+    },
+    {
+      "skill_id": "SK016",
+      "skill_name": "火焰护盾",
+      "skill_type": "BUFF",
+      "cooldown": 4,
+      "description": "释放火焰护盾，反弹50%伤害",
+      "buff_type": "FIRE_SHIELD",
+      "buff_value": 0.5,
+      "buff_duration": 2
+    },
+    {
+      "skill_id": "SK017",
+      "skill_name": "爆裂",
+      "skill_type": "ATTACK",
+      "cooldown": 3,
+      "description": "自身爆裂，造成30点伤害",
+      "damage": 30
+    },
+    {
+      "skill_id": "SK018",
+      "skill_name": "冰冻射线",
+      "skill_type": "DEBUFF",
+      "cooldown": 3,
+      "description": "发射冰冻射线，使玩家无法重掷",
+      "debuff_type": "FREEZE",
+      "debuff_duration": 2
+    },
+    {
+      "skill_id": "SK019",
+      "skill_name": "寒冰护盾",
+      "skill_type": "BUFF",
+      "cooldown": 4,
+      "description": "释放寒冰护盾，提升防御力30%",
+      "buff_type": "DEF_UP",
+      "buff_value": 0.3,
+      "buff_duration": 2
+    },
+    {
+      "skill_id": "SK020",
+      "skill_name": "冰锥",
+      "skill_type": "ATTACK",
+      "cooldown": 2,
+      "description": "发射冰锥，造成18点伤害",
+      "damage": 18
+    },
+    {
+      "skill_id": "SK021",
+      "skill_name": "冰息",
+      "skill_type": "DEBUFF",
+      "cooldown": 4,
+      "description": "喷吐冰息，使玩家无法重掷",
+      "debuff_type": "FREEZE",
+      "debuff_duration": 2
+    },
+    {
+      "skill_id": "SK022",
+      "skill_name": "暴风雪",
+      "skill_type": "ATTACK",
+      "cooldown": 5,
+      "description": "召唤暴风雪，造成28点伤害",
+      "damage": 28
+    },
+    {
+      "skill_id": "SK023",
+      "skill_name": "虚空撕裂",
+      "skill_type": "ATTACK",
+      "cooldown": 2,
+      "description": "撕裂虚空，造成22点伤害",
+      "damage": 22
+    },
+    {
+      "skill_id": "SK024",
+      "skill_name": "暗影召唤",
+      "skill_type": "ATTACK",
+      "cooldown": 4,
+      "description": "召唤暗影协助战斗，造成20点伤害",
+      "damage": 20
+    },
+    {
+      "skill_id": "SK025",
+      "skill_name": "深渊凝视",
+      "skill_type": "DEBUFF",
+      "cooldown": 3,
+      "description": "凝视深渊，使玩家攻击力降低20%",
+      "debuff_type": "FEAR",
+      "debuff_value": 0.2,
+      "debuff_duration": 2
+    },
+    {
+      "skill_id": "SK026",
+      "skill_name": "暗影打击",
+      "skill_type": "ATTACK",
+      "cooldown": 2,
+      "description": "发动暗影打击，造成25点伤害",
+      "damage": 25
+    },
+    {
+      "skill_id": "SK027",
+      "skill_name": "死亡诅咒",
+      "skill_type": "DEBUFF",
+      "cooldown": 4,
+      "description": "施加死亡诅咒，使玩家每回合受到12点伤害",
+      "debuff_type": "DEATH_CURSE",
+      "debuff_damage": 12,
+      "debuff_duration": 3
+    },
+    {
+      "skill_id": "SK028",
+      "skill_name": "虚空爆发",
+      "skill_type": "ATTACK",
+      "cooldown": 5,
+      "description": "引发虚空爆发，造成35点伤害",
+      "damage": 35
+    }
+  ]
+}

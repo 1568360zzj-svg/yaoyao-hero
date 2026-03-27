@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+temp/
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.xlsx
+*.xls
+docs/generated/
+assets/generated/

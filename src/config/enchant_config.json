@@ -1,0 +1,148 @@
+{
+  "enchants": [
+    {
+      "enchant_id": "E001",
+      "enchant_name": "磁铁",
+      "rarity": "RARE",
+      "trigger_type": "ON_REROLL",
+      "description": "重掷时结果只会是1或6",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 2
+      },
+      "weight": 10
+    },
+    {
+      "enchant_id": "E002",
+      "enchant_name": "阶梯·上",
+      "rarity": "COMMON",
+      "trigger_type": "ON_REROLL",
+      "description": "重掷后点数只会>=当前点数",
+      "unlock_condition": {
+        "type": "DEFAULT",
+        "value": 0
+      },
+      "weight": 20
+    },
+    {
+      "enchant_id": "E003",
+      "enchant_name": "阶梯·下",
+      "rarity": "COMMON",
+      "trigger_type": "ON_REROLL",
+      "description": "重掷后点数只会<=当前点数",
+      "unlock_condition": {
+        "type": "DEFAULT",
+        "value": 0
+      },
+      "weight": 20
+    },
+    {
+      "enchant_id": "E004",
+      "enchant_name": "镜像",
+      "rarity": "RARE",
+      "trigger_type": "ON_REROLL",
+      "description": "首次重掷时其他骰子同步",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 4
+      },
+      "weight": 10
+    },
+    {
+      "enchant_id": "E005",
+      "enchant_name": "锁定锚",
+      "rarity": "COMMON",
+      "trigger_type": "ON_TURN_START",
+      "description": "回合开始自动锁定+点数+2",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 3
+      },
+      "weight": 15
+    },
+    {
+      "enchant_id": "E006",
+      "enchant_name": "连击印记",
+      "rarity": "EPIC",
+      "trigger_type": "ON_MATERIAL_TRIGGER",
+      "description": "材质效果额外触发1次",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 6
+      },
+      "weight": 5
+    },
+    {
+      "enchant_id": "E007",
+      "enchant_name": "暴击骰",
+      "rarity": "EPIC",
+      "trigger_type": "ON_ATTACK",
+      "description": "该骰子点数x1.5",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 5
+      },
+      "weight": 5
+    },
+    {
+      "enchant_id": "E008",
+      "enchant_name": "回响",
+      "rarity": "EPIC",
+      "trigger_type": "ON_ATTACK_END",
+      "description": "重掷>=2次时攻击后返还1次",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 7
+      },
+      "weight": 5
+    },
+    {
+      "enchant_id": "E009",
+      "enchant_name": "贪婪",
+      "rarity": "EPIC",
+      "trigger_type": "ON_ATTACK_SETTLE",
+      "description": "骰子为6时金币+50%",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 8
+      },
+      "weight": 5
+    },
+    {
+      "enchant_id": "E010",
+      "enchant_name": "守护",
+      "rarity": "COMMON",
+      "trigger_type": "ON_ATTACK",
+      "description": "骰子偶数时获得护盾",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 4
+      },
+      "weight": 15
+    },
+    {
+      "enchant_id": "E011",
+      "enchant_name": "献祭",
+      "rarity": "EPIC",
+      "trigger_type": "ON_ATTACK",
+      "description": "消耗10%HP，该骰子点数翻倍",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 9
+      },
+      "weight": 5
+    },
+    {
+      "enchant_id": "E012",
+      "enchant_name": "复制",
+      "rarity": "LEGENDARY",
+      "trigger_type": "ON_COMBAT_START",
+      "description": "战斗开始时复制相邻骰子附魔",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 10
+      },
+      "weight": 2
+    }
+  ]
+}

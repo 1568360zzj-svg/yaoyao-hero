@@ -1,0 +1,174 @@
+{
+  "materials": [
+    {
+      "material_id": "IRON",
+      "material_name": "铁质",
+      "material_color": "#A0A0A0",
+      "material_description": "每次重掷后触发剑气效果，对目标造成额外伤害",
+      "unlock_condition": {
+        "type": "DEFAULT",
+        "value": 0
+      },
+      "unlock_cost": {
+        "gold": 0,
+        "gems": 0
+      },
+      "effect": {
+        "trigger_type": "ON_REROLL",
+        "damage_percent": 0.3,
+        "damage_formula": "BASE_DAMAGE * 0.3"
+      },
+      "dice_images": {
+        "1": "assets/images/dice/iron/dice_iron_1.png",
+        "2": "assets/images/dice/iron/dice_iron_2.png",
+        "3": "assets/images/dice/iron/dice_iron_3.png",
+        "4": "assets/images/dice/iron/dice_iron_4.png",
+        "5": "assets/images/dice/iron/dice_iron_5.png",
+        "6": "assets/images/dice/iron/dice_iron_6.png"
+      },
+      "effect_vfx": "vfx_iron_slash"
+    },
+    {
+      "material_id": "STEEL",
+      "material_name": "钢质",
+      "material_color": "#C0C0C0",
+      "material_description": "达成骰型时伤害+50%",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 3
+      },
+      "unlock_cost": {
+        "gold": 500,
+        "gems": 0
+      },
+      "effect": {
+        "trigger_type": "ON_PATTERN",
+        "damage_bonus_percent": 0.5,
+        "damage_formula": "BASE_DAMAGE * 1.5"
+      },
+      "dice_images": {
+        "1": "assets/images/dice/steel/dice_steel_1.png",
+        "2": "assets/images/dice/steel/dice_steel_2.png",
+        "3": "assets/images/dice/steel/dice_steel_3.png",
+        "4": "assets/images/dice/steel/dice_steel_4.png",
+        "5": "assets/images/dice/steel/dice_steel_5.png",
+        "6": "assets/images/dice/steel/dice_steel_6.png"
+      },
+      "effect_vfx": "vfx_steel_cleave"
+    },
+    {
+      "material_id": "COPPER",
+      "material_name": "铜质",
+      "material_color": "#B87333",
+      "material_description": "攻击时对全体敌人造成AOE伤害",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 5
+      },
+      "unlock_cost": {
+        "gold": 1000,
+        "gems": 0
+      },
+      "effect": {
+        "trigger_type": "ON_ATTACK",
+        "aoe_damage_percent": 0.5,
+        "damage_formula": "BASE_DAMAGE * 0.5"
+      },
+      "dice_images": {
+        "1": "assets/images/dice/copper/dice_copper_1.png",
+        "2": "assets/images/dice/copper/dice_copper_2.png",
+        "3": "assets/images/dice/copper/dice_copper_3.png",
+        "4": "assets/images/dice/copper/dice_copper_4.png",
+        "5": "assets/images/dice/copper/dice_copper_5.png",
+        "6": "assets/images/dice/copper/dice_copper_6.png"
+      },
+      "effect_vfx": "vfx_copper_quake"
+    },
+    {
+      "material_id": "SILVER",
+      "material_name": "银质",
+      "material_color": "#E5E4E2",
+      "material_description": "叠加标记，满3层引爆造成爆发伤害",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 7
+      },
+      "unlock_cost": {
+        "gold": 1500,
+        "gems": 0
+      },
+      "effect": {
+        "trigger_type": "ON_ATTACK",
+        "mark_max_stacks": 3,
+        "mark_damage_percent": 0.5,
+        "damage_formula": "ACCUMULATED_DAMAGE * 0.5 * MARKS"
+      },
+      "dice_images": {
+        "1": "assets/images/dice/silver/dice_silver_1.png",
+        "2": "assets/images/dice/silver/dice_silver_2.png",
+        "3": "assets/images/dice/silver/dice_silver_3.png",
+        "4": "assets/images/dice/silver/dice_silver_4.png",
+        "5": "assets/images/dice/silver/dice_silver_5.png",
+        "6": "assets/images/dice/silver/dice_silver_6.png"
+      },
+      "effect_vfx": "vfx_silver_blade"
+    },
+    {
+      "material_id": "GOLD",
+      "material_name": "金质",
+      "material_color": "#FFD700",
+      "material_description": "攻击时回复玩家HP",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 10
+      },
+      "unlock_cost": {
+        "gold": 2000,
+        "gems": 0
+      },
+      "effect": {
+        "trigger_type": "ON_ATTACK",
+        "heal_percent": 0.2,
+        "heal_formula": "BASE_DAMAGE * 0.2"
+      },
+      "dice_images": {
+        "1": "assets/images/dice/gold/dice_gold_1.png",
+        "2": "assets/images/dice/gold/dice_gold_2.png",
+        "3": "assets/images/dice/gold/dice_gold_3.png",
+        "4": "assets/images/dice/gold/dice_gold_4.png",
+        "5": "assets/images/dice/gold/dice_gold_5.png",
+        "6": "assets/images/dice/gold/dice_gold_6.png"
+      },
+      "effect_vfx": "vfx_gold_heal"
+    },
+    {
+      "material_id": "DARK",
+      "material_name": "暗质",
+      "material_color": "#4B0082",
+      "material_description": "攻击时降低敌人DEF",
+      "unlock_condition": {
+        "type": "LEVEL",
+        "value": 12
+      },
+      "unlock_cost": {
+        "gold": 3000,
+        "gems": 50
+      },
+      "effect": {
+        "trigger_type": "ON_ATTACK",
+        "def_reduction_percent": 0.1,
+        "def_reduction_max_stacks": 5,
+        "def_reduction_formula": "ENEMY_DEF * 0.1 * STACKS"
+      },
+      "dice_images": {
+        "1": "assets/images/dice/dark/dice_dark_1.png",
+        "2": "assets/images/dice/dark/dice_dark_2.png",
+        "3": "assets/images/dice/dark/dice_dark_3.png",
+        "4": "assets/images/dice/dark/dice_dark_4.png",
+        "5": "assets/images/dice/dark/dice_dark_5.png",
+        "6": "assets/images/dice/dark/dice_dark_6.png"
+      },
+      "effect_vfx": "vfx_dark_chain"
+    }
+  ]
+}

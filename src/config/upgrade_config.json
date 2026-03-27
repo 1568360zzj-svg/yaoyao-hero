@@ -1,0 +1,564 @@
+{
+  "upgrade_pools": [
+    {
+      "pool_id": "dice_upgrade",
+      "pool_name": "骰子升级",
+      "pool_type": "DICE",
+      "description": "升级骰子属性",
+      "options": [
+        {
+          "option_id": "dice_damage",
+          "option_name": "攻击力+2",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_damage",
+          "rarity": "COMMON",
+          "weight": 30,
+          "effect": {
+            "type": "DAMAGE",
+            "value": 2,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "dice_defense",
+          "option_name": "防御力+2",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_defense",
+          "rarity": "COMMON",
+          "weight": 30,
+          "effect": {
+            "type": "DEFENSE",
+            "value": 2,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "dice_health",
+          "option_name": "生命值+5",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_health",
+          "rarity": "COMMON",
+          "weight": 30,
+          "effect": {
+            "type": "HEALTH",
+            "value": 5,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "dice_critical",
+          "option_name": "暴击率+5%",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_critical",
+          "rarity": "UNCOMMON",
+          "weight": 20,
+          "effect": {
+            "type": "CRITICAL_CHANCE",
+            "value": 0.05,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "dice_speed",
+          "option_name": "速度+1",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_speed",
+          "rarity": "UNCOMMON",
+          "weight": 20,
+          "effect": {
+            "type": "SPEED",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "dice_pattern_bonus",
+          "option_name": "骰型伤害+10%",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_pattern",
+          "rarity": "RARE",
+          "weight": 15,
+          "effect": {
+            "type": "PATTERN_BONUS",
+            "value": 0.1,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "dice_elemental",
+          "option_name": "元素伤害+15%",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_elemental",
+          "rarity": "RARE",
+          "weight": 15,
+          "effect": {
+            "type": "ELEMENTAL_DAMAGE",
+            "value": 0.15,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "dice_lucky",
+          "option_name": "幸运值+10%",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_lucky",
+          "rarity": "EPIC",
+          "weight": 10,
+          "effect": {
+            "type": "LUCK",
+            "value": 0.1,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "dice_life_steal",
+          "option_name": "生命偷取+10%",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_life_steal",
+          "rarity": "EPIC",
+          "weight": 10,
+          "effect": {
+            "type": "LIFE_STEAL",
+            "value": 0.1,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "dice_all_stats",
+          "option_name": "所有属性+5%",
+          "option_type": "STAT",
+          "icon": "upgrade_dice_all",
+          "rarity": "LEGENDARY",
+          "weight": 5,
+          "effect": {
+            "type": "ALL_STATS",
+            "value": 0.05,
+            "is_percent": true
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "skill_upgrade",
+      "pool_name": "技能升级",
+      "pool_type": "SKILL",
+      "description": "升级技能效果",
+      "options": [
+        {
+          "option_id": "skill_damage",
+          "option_name": "技能伤害+15%",
+          "option_type": "STAT",
+          "icon": "upgrade_skill_damage",
+          "rarity": "COMMON",
+          "weight": 30,
+          "effect": {
+            "type": "SKILL_DAMAGE",
+            "value": 0.15,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "skill_cooldown",
+          "option_name": "冷却时间-1",
+          "option_type": "STAT",
+          "icon": "upgrade_skill_cooldown",
+          "rarity": "UNCOMMON",
+          "weight": 25,
+          "effect": {
+            "type": "COOLDOWN_REDUCTION",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "skill_mana_cost",
+          "option_name": "法力消耗-10%",
+          "option_type": "STAT",
+          "icon": "upgrade_skill_mana",
+          "rarity": "UNCOMMON",
+          "weight": 25,
+          "effect": {
+            "type": "MANA_COST_REDUCTION",
+            "value": 0.1,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "skill_range",
+          "option_name": "技能范围+1",
+          "option_type": "STAT",
+          "icon": "upgrade_skill_range",
+          "rarity": "RARE",
+          "weight": 20,
+          "effect": {
+            "type": "RANGE_BONUS",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "skill_duration",
+          "option_name": "效果持续时间+1",
+          "option_type": "STAT",
+          "icon": "upgrade_skill_duration",
+          "rarity": "RARE",
+          "weight": 20,
+          "effect": {
+            "type": "DURATION_BONUS",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "skill_mastery",
+          "option_name": "技能精通（所有技能效果+20%）",
+          "option_type": "STAT",
+          "icon": "upgrade_skill_mastery",
+          "rarity": "EPIC",
+          "weight": 15,
+          "effect": {
+            "type": "SKILL_MASTERY",
+            "value": 0.2,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "skill_double_cast",
+          "option_name": "双重施法（技能释放两次）",
+          "option_type": "STAT",
+          "icon": "upgrade_skill_double",
+          "rarity": "LEGENDARY",
+          "weight": 10,
+          "effect": {
+            "type": "DOUBLE_CAST",
+            "value": 2,
+            "is_percent": false
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "material_upgrade",
+      "pool_name": "材质升级",
+      "pool_type": "MATERIAL",
+      "description": "升级材质品质",
+      "options": [
+        {
+          "option_id": "material_iron",
+          "option_name": "铁材质",
+          "option_type": "MATERIAL",
+          "icon": "upgrade_material_iron",
+          "rarity": "COMMON",
+          "weight": 40,
+          "effect": {
+            "type": "MATERIAL",
+            "value": "iron",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "material_steel",
+          "option_name": "钢材质",
+          "option_type": "MATERIAL",
+          "icon": "upgrade_material_steel",
+          "rarity": "UNCOMMON",
+          "weight": 30,
+          "effect": {
+            "type": "MATERIAL",
+            "value": "steel",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "material_silver",
+          "option_name": "银材质",
+          "option_type": "MATERIAL",
+          "icon": "upgrade_material_silver",
+          "rarity": "RARE",
+          "weight": 20,
+          "effect": {
+            "type": "MATERIAL",
+            "value": "silver",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "material_gold",
+          "option_name": "金材质",
+          "option_type": "MATERIAL",
+          "icon": "upgrade_material_gold",
+          "rarity": "EPIC",
+          "weight": 15,
+          "effect": {
+            "type": "MATERIAL",
+            "value": "gold",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "material_mithril",
+          "option_name": "秘银材质",
+          "option_type": "MATERIAL",
+          "icon": "upgrade_material_mithril",
+          "rarity": "LEGENDARY",
+          "weight": 10,
+          "effect": {
+            "type": "MATERIAL",
+            "value": "mithril",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "material_dragon_scale",
+          "option_name": "龙鳞材质",
+          "option_type": "MATERIAL",
+          "icon": "upgrade_material_dragon",
+          "rarity": "LEGENDARY",
+          "weight": 5,
+          "effect": {
+            "type": "MATERIAL",
+            "value": "dragon_scale",
+            "is_percent": false
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "enchant_upgrade",
+      "pool_name": "附魔升级",
+      "pool_type": "ENCHANT",
+      "description": "添加或升级附魔",
+      "options": [
+        {
+          "option_id": "enchant_sharpness",
+          "option_name": "锋利附魔",
+          "option_type": "ENCHANT",
+          "icon": "upgrade_enchant_sharpness",
+          "rarity": "COMMON",
+          "weight": 30,
+          "effect": {
+            "type": "ENCHANT",
+            "value": "sharpness",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "enchant_fire",
+          "option_name": "火焰附魔",
+          "option_type": "ENCHANT",
+          "icon": "upgrade_enchant_fire",
+          "rarity": "UNCOMMON",
+          "weight": 25,
+          "effect": {
+            "type": "ENCHANT",
+            "value": "fire_damage",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "enchant_ice",
+          "option_name": "冰霜附魔",
+          "option_type": "ENCHANT",
+          "icon": "upgrade_enchant_ice",
+          "rarity": "UNCOMMON",
+          "weight": 25,
+          "effect": {
+            "type": "ENCHANT",
+            "value": "ice_damage",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "enchant_lightning",
+          "option_name": "雷电附魔",
+          "option_type": "ENCHANT",
+          "icon": "upgrade_enchant_lightning",
+          "rarity": "RARE",
+          "weight": 20,
+          "effect": {
+            "type": "ENCHANT",
+            "value": "lightning_damage",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "enchant_life_steal",
+          "option_name": "生命偷取附魔",
+          "option_type": "ENCHANT",
+          "icon": "upgrade_enchant_life_steal",
+          "rarity": "RARE",
+          "weight": 20,
+          "effect": {
+            "type": "ENCHANT",
+            "value": "life_steal",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "enchant_vampirism",
+          "option_name": "吸血鬼附魔",
+          "option_type": "ENCHANT",
+          "icon": "upgrade_enchant_vampirism",
+          "rarity": "EPIC",
+          "weight": 15,
+          "effect": {
+            "type": "ENCHANT",
+            "value": "vampirism",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "enchant_reflect",
+          "option_name": "反射附魔",
+          "option_type": "ENCHANT",
+          "icon": "upgrade_enchant_reflect",
+          "rarity": "EPIC",
+          "weight": 15,
+          "effect": {
+            "type": "ENCHANT",
+            "value": "reflect",
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "enchant_mana_efficiency",
+          "option_name": "法力效率附魔",
+          "option_type": "ENCHANT",
+          "icon": "upgrade_enchant_mana",
+          "rarity": "LEGENDARY",
+          "weight": 10,
+          "effect": {
+            "type": "ENCHANT",
+            "value": "mana_efficiency",
+            "is_percent": false
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "special_upgrade",
+      "pool_name": "特殊升级",
+      "pool_type": "SPECIAL",
+      "description": "特殊升级选项",
+      "options": [
+        {
+          "option_id": "reroll",
+          "option_name": "免费重摇",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_reroll",
+          "rarity": "COMMON",
+          "weight": 35,
+          "effect": {
+            "type": "REROLL",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "gold_bonus",
+          "option_name": "金币+50",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_gold",
+          "rarity": "COMMON",
+          "weight": 35,
+          "effect": {
+            "type": "GOLD",
+            "value": 50,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "heal",
+          "option_name": "恢复30%生命值",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_heal",
+          "rarity": "UNCOMMON",
+          "weight": 25,
+          "effect": {
+            "type": "HEAL",
+            "value": 0.3,
+            "is_percent": true
+          }
+        },
+        {
+          "option_id": "shield",
+          "option_name": "获得20点护盾",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_shield",
+          "rarity": "UNCOMMON",
+          "weight": 25,
+          "effect": {
+            "type": "SHIELD",
+            "value": 20,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "chest",
+          "option_name": "获得宝箱",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_chest",
+          "rarity": "RARE",
+          "weight": 20,
+          "effect": {
+            "type": "CHEST",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "random_skill",
+          "option_name": "随机获得一个技能",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_random_skill",
+          "rarity": "RARE",
+          "weight": 20,
+          "effect": {
+            "type": "RANDOM_SKILL",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "random_material",
+          "option_name": "随机获得一个材质",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_random_material",
+          "rarity": "EPIC",
+          "weight": 15,
+          "effect": {
+            "type": "RANDOM_MATERIAL",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "random_enchant",
+          "option_name": "随机获得一个附魔",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_random_enchant",
+          "rarity": "EPIC",
+          "weight": 15,
+          "effect": {
+            "type": "RANDOM_ENCHANT",
+            "value": 1,
+            "is_percent": false
+          }
+        },
+        {
+          "option_id": "all_upgrades",
+          "option_name": "所有升级（随机3个升级）",
+          "option_type": "SPECIAL",
+          "icon": "upgrade_all",
+          "rarity": "LEGENDARY",
+          "weight": 10,
+          "effect": {
+            "type": "ALL_UPGRADES",
+            "value": 3,
+            "is_percent": false
+          }
+        }
+      ]
+    }
+  ]
+}

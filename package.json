@@ -1,0 +1,37 @@
+{
+  "name": "yaoyao-hero",
+  "version": "1.0.0",
+  "description": "H5小游戏开发框架 - 支持配置表、美术资源管理、UI设计、文档生成",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "config:convert": "node tools/scripts/convertConfig.js",
+    "assets:optimize": "node tools/scripts/optimizeAssets.js",
+    "assets:generate": "node tools/scripts/generateAssets.js",
+    "docs:generate": "node tools/scripts/generateDocs.js",
+    "ui:editor": "node tools/scripts/uiEditor.js"
+  },
+  "keywords": ["h5", "game", "phaser", "tool"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "phaser": "^3.70.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "vite-plugin-checker": "^0.6.0",
+    "eslint": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "prettier": "^3.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "xlsx": "^0.18.5",
+    "sharp": "^0.33.0",
+    "marked": "^11.0.0"
+  }
+}

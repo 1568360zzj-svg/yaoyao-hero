@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(tasklist)",
+      "Bash(taskkill //F //PID 31404 //PID 23604)",
+      "Bash(timeout 10 npx vite --port 3001)",
+      "Bash(curl -s http://localhost:4000/src/config/game.config.ts)",
+      "Read(//d/YaoyaoHero/**)",
+      "Bash(npm install:*)"
+    ],
+    "additionalDirectories": [
+      "D:\\YaoyaoHero\\src\\scenes",
+      "D:\\YaoyaoHero\\src\\utils",
+      "D:\\YaoyaoHero"
+    ]
+  }
+}

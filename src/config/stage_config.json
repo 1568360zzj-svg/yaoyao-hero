@@ -1,0 +1,1589 @@
+{
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "chapter_name": "新手森林",
+      "environment_effect": null,
+      "stages": [
+        {
+          "stage_id": "1-1",
+          "stage_name": "森林入口",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E001",
+                  "enemy_name": "哥布林",
+                  "type": "NORMAL",
+                  "hp": 30,
+                  "atk": 5,
+                  "def": 2,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-2",
+          "stage_name": "森林小径",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E001",
+                  "enemy_name": "哥布林",
+                  "type": "NORMAL",
+                  "hp": 35,
+                  "atk": 6,
+                  "def": 2,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E001",
+                  "enemy_name": "哥布林",
+                  "type": "NORMAL",
+                  "hp": 35,
+                  "atk": 6,
+                  "def": 2,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-3",
+          "stage_name": "森林深处",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E001",
+                  "enemy_name": "哥布林",
+                  "type": "NORMAL",
+                  "hp": 40,
+                  "atk": 7,
+                  "def": 3,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E002",
+                  "enemy_name": "哥布林射手",
+                  "type": "NORMAL",
+                  "hp": 25,
+                  "atk": 10,
+                  "def": 1,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E003",
+                  "enemy_name": "哥布林战士",
+                  "type": "NORMAL",
+                  "hp": 50,
+                  "atk": 8,
+                  "def": 4,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-4",
+          "stage_name": "森林营地",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E003",
+                  "enemy_name": "哥布林战士",
+                  "type": "NORMAL",
+                  "hp": 45,
+                  "atk": 8,
+                  "def": 4,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E002",
+                  "enemy_name": "哥布林射手",
+                  "type": "NORMAL",
+                  "hp": 30,
+                  "atk": 11,
+                  "def": 1,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-5",
+          "stage_name": "森林边缘",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E004",
+                  "enemy_name": "哥布林队长",
+                  "type": "ELITE",
+                  "hp": 80,
+                  "atk": 12,
+                  "def": 5,
+                  "skills": ["SK004"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-6",
+          "stage_name": "森林迷雾",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E003",
+                  "enemy_name": "哥布林战士",
+                  "type": "NORMAL",
+                  "hp": 50,
+                  "atk": 9,
+                  "def": 4,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E003",
+                  "enemy_name": "哥布林战士",
+                  "type": "NORMAL",
+                  "hp": 50,
+                  "atk": 9,
+                  "def": 4,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E002",
+                  "enemy_name": "哥布林射手",
+                  "type": "NORMAL",
+                  "hp": 35,
+                  "atk": 12,
+                  "def": 2,
+                  "skills": ["SK006"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-7",
+          "stage_name": "森林陷阱",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E005",
+                  "enemy_name": "哥布林巫师",
+                  "type": "NORMAL",
+                  "hp": 40,
+                  "atk": 15,
+                  "def": 2,
+                  "skills": ["SK001"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-8",
+          "stage_name": "森林深处",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E005",
+                  "enemy_name": "哥布林巫师",
+                  "type": "NORMAL",
+                  "hp": 45,
+                  "atk": 16,
+                  "def": 2,
+                  "skills": ["SK001"],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E003",
+                  "enemy_name": "哥布林战士",
+                  "type": "NORMAL",
+                  "hp": 55,
+                  "atk": 10,
+                  "def": 5,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-9",
+          "stage_name": "森林精英",
+          "stage_type": "ELITE",
+          "max_rounds": 35,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E006",
+                  "enemy_name": "哥布林精英战士",
+                  "type": "ELITE",
+                  "hp": 100,
+                  "atk": 15,
+                  "def": 6,
+                  "skills": ["SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "1-10",
+          "stage_name": "哥布林皇帝",
+          "stage_type": "BOSS",
+          "max_rounds": 40,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "B001",
+                  "enemy_name": "哥布林皇帝",
+                  "type": "BOSS",
+                  "hp": 300,
+                  "atk": 20,
+                  "def": 8,
+                  "skills": ["SK004", "SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": 2,
+      "chapter_name": "荒芜沙漠",
+      "environment_effect": null,
+      "stages": [
+        {
+          "stage_id": "2-1",
+          "stage_name": "沙漠入口",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E007",
+                  "enemy_name": "沙漠蝎子",
+                  "type": "NORMAL",
+                  "hp": 40,
+                  "atk": 8,
+                  "def": 3,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-2",
+          "stage_name": "沙丘小径",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E007",
+                  "enemy_name": "沙漠蝎子",
+                  "type": "NORMAL",
+                  "hp": 45,
+                  "atk": 9,
+                  "def": 3,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E007",
+                  "enemy_name": "沙漠蝎子",
+                  "type": "NORMAL",
+                  "hp": 45,
+                  "atk": 9,
+                  "def": 3,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-3",
+          "stage_name": "沙漠绿洲",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E008",
+                  "enemy_name": "沙盗",
+                  "type": "NORMAL",
+                  "hp": 50,
+                  "atk": 10,
+                  "def": 4,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E009",
+                  "enemy_name": "沙盗射手",
+                  "type": "NORMAL",
+                  "hp": 35,
+                  "atk": 13,
+                  "def": 2,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E010",
+                  "enemy_name": "沙盗战士",
+                  "type": "NORMAL",
+                  "hp": 60,
+                  "atk": 11,
+                  "def": 5,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-4",
+          "stage_name": "沙漠营地",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E010",
+                  "enemy_name": "沙盗战士",
+                  "type": "NORMAL",
+                  "hp": 55,
+                  "atk": 11,
+                  "def": 5,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E009",
+                  "enemy_name": "沙盗射手",
+                  "type": "NORMAL",
+                  "hp": 40,
+                  "atk": 14,
+                  "def": 2,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-5",
+          "stage_name": "沙漠遗迹",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E011",
+                  "enemy_name": "沙盗队长",
+                  "type": "ELITE",
+                  "hp": 90,
+                  "atk": 14,
+                  "def": 6,
+                  "skills": ["SK004"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-6",
+          "stage_name": "沙尘暴",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E010",
+                  "enemy_name": "沙盗战士",
+                  "type": "NORMAL",
+                  "hp": 60,
+                  "atk": 12,
+                  "def": 5,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E010",
+                  "enemy_name": "沙盗战士",
+                  "type": "NORMAL",
+                  "hp": 60,
+                  "atk": 12,
+                  "def": 5,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E009",
+                  "enemy_name": "沙盗射手",
+                  "type": "NORMAL",
+                  "hp": 45,
+                  "atk": 15,
+                  "def": 2,
+                  "skills": ["SK006"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-7",
+          "stage_name": "沙漠巫师",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E012",
+                  "enemy_name": "沙盗巫师",
+                  "type": "NORMAL",
+                  "hp": 50,
+                  "atk": 18,
+                  "def": 2,
+                  "skills": ["SK001"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-8",
+          "stage_name": "沙漠深处",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E012",
+                  "enemy_name": "沙盗巫师",
+                  "type": "NORMAL",
+                  "hp": 55,
+                  "atk": 19,
+                  "def": 2,
+                  "skills": ["SK001"],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E010",
+                  "enemy_name": "沙盗战士",
+                  "type": "NORMAL",
+                  "hp": 65,
+                  "atk": 13,
+                  "def": 6,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-9",
+          "stage_name": "沙漠精英",
+          "stage_type": "ELITE",
+          "max_rounds": 35,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E013",
+                  "enemy_name": "沙盗精英战士",
+                  "type": "ELITE",
+                  "hp": 110,
+                  "atk": 17,
+                  "def": 7,
+                  "skills": ["SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "2-10",
+          "stage_name": "沙盗王",
+          "stage_type": "BOSS",
+          "max_rounds": 40,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "B002",
+                  "enemy_name": "沙盗王",
+                  "type": "BOSS",
+                  "hp": 330,
+                  "atk": 22,
+                  "def": 9,
+                  "skills": ["SK004", "SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": 3,
+      "chapter_name": "冰封雪山",
+      "environment_effect": null,
+      "stages": [
+        {
+          "stage_id": "3-1",
+          "stage_name": "雪山脚下",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E014",
+                  "enemy_name": "雪狼",
+                  "type": "NORMAL",
+                  "hp": 50,
+                  "atk": 10,
+                  "def": 4,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-2",
+          "stage_name": "雪径",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E014",
+                  "enemy_name": "雪狼",
+                  "type": "NORMAL",
+                  "hp": 55,
+                  "atk": 11,
+                  "def": 4,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E014",
+                  "enemy_name": "雪狼",
+                  "type": "NORMAL",
+                  "hp": 55,
+                  "atk": 11,
+                  "def": 4,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-3",
+          "stage_name": "雪山营地",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E015",
+                  "enemy_name": "冰霜巨人",
+                  "type": "NORMAL",
+                  "hp": 60,
+                  "atk": 12,
+                  "def": 5,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E016",
+                  "enemy_name": "冰霜射手",
+                  "type": "NORMAL",
+                  "hp": 45,
+                  "atk": 15,
+                  "def": 3,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E017",
+                  "enemy_name": "冰霜战士",
+                  "type": "NORMAL",
+                  "hp": 70,
+                  "atk": 13,
+                  "def": 6,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-4",
+          "stage_name": "冰洞",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E017",
+                  "enemy_name": "冰霜战士",
+                  "type": "NORMAL",
+                  "hp": 65,
+                  "atk": 13,
+                  "def": 6,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E016",
+                  "enemy_name": "冰霜射手",
+                  "type": "NORMAL",
+                  "hp": 50,
+                  "atk": 16,
+                  "def": 3,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-5",
+          "stage_name": "冰封遗迹",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E018",
+                  "enemy_name": "冰霜队长",
+                  "type": "ELITE",
+                  "hp": 100,
+                  "atk": 16,
+                  "def": 7,
+                  "skills": ["SK004"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-6",
+          "stage_name": "暴风雪",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E017",
+                  "enemy_name": "冰霜战士",
+                  "type": "NORMAL",
+                  "hp": 70,
+                  "atk": 14,
+                  "def": 6,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E017",
+                  "enemy_name": "冰霜战士",
+                  "type": "NORMAL",
+                  "hp": 70,
+                  "atk": 14,
+                  "def": 6,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E016",
+                  "enemy_name": "冰霜射手",
+                  "type": "NORMAL",
+                  "hp": 55,
+                  "atk": 17,
+                  "def": 3,
+                  "skills": ["SK006"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-7",
+          "stage_name": "冰霜巫师",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E019",
+                  "enemy_name": "冰霜巫师",
+                  "type": "NORMAL",
+                  "hp": 60,
+                  "atk": 20,
+                  "def": 3,
+                  "skills": ["SK001"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-8",
+          "stage_name": "雪山深处",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E019",
+                  "enemy_name": "冰霜巫师",
+                  "type": "NORMAL",
+                  "hp": 65,
+                  "atk": 21,
+                  "def": 3,
+                  "skills": ["SK001"],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E017",
+                  "enemy_name": "冰霜战士",
+                  "type": "NORMAL",
+                  "hp": 75,
+                  "atk": 15,
+                  "def": 7,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-9",
+          "stage_name": "冰霜精英",
+          "stage_type": "ELITE",
+          "max_rounds": 35,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E020",
+                  "enemy_name": "冰霜精英战士",
+                  "type": "ELITE",
+                  "hp": 120,
+                  "atk": 19,
+                  "def": 8,
+                  "skills": ["SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "3-10",
+          "stage_name": "冰霜女王",
+          "stage_type": "BOSS",
+          "max_rounds": 40,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "B003",
+                  "enemy_name": "冰霜女王",
+                  "type": "BOSS",
+                  "hp": 360,
+                  "atk": 24,
+                  "def": 10,
+                  "skills": ["SK004", "SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": 4,
+      "chapter_name": "熔岩火山",
+      "environment_effect": null,
+      "stages": [
+        {
+          "stage_id": "4-1",
+          "stage_name": "火山脚下",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E021",
+                  "enemy_name": "火焰史莱姆",
+                  "type": "NORMAL",
+                  "hp": 60,
+                  "atk": 12,
+                  "def": 5,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-2",
+          "stage_name": "熔岩小径",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E021",
+                  "enemy_name": "火焰史莱姆",
+                  "type": "NORMAL",
+                  "hp": 65,
+                  "atk": 13,
+                  "def": 5,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E021",
+                  "enemy_name": "火焰史莱姆",
+                  "type": "NORMAL",
+                  "hp": 65,
+                  "atk": 13,
+                  "def": 5,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-3",
+          "stage_name": "熔岩洞穴",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E022",
+                  "enemy_name": "火焰恶魔",
+                  "type": "NORMAL",
+                  "hp": 70,
+                  "atk": 14,
+                  "def": 6,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E023",
+                  "enemy_name": "火焰射手",
+                  "type": "NORMAL",
+                  "hp": 55,
+                  "atk": 17,
+                  "def": 4,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E024",
+                  "enemy_name": "火焰战士",
+                  "type": "NORMAL",
+                  "hp": 80,
+                  "atk": 15,
+                  "def": 7,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-4",
+          "stage_name": "火山营地",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E024",
+                  "enemy_name": "火焰战士",
+                  "type": "NORMAL",
+                  "hp": 75,
+                  "atk": 15,
+                  "def": 7,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E023",
+                  "enemy_name": "火焰射手",
+                  "type": "NORMAL",
+                  "hp": 60,
+                  "atk": 18,
+                  "def": 4,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-5",
+          "stage_name": "熔岩遗迹",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E025",
+                  "enemy_name": "火焰队长",
+                  "type": "ELITE",
+                  "hp": 110,
+                  "atk": 18,
+                  "def": 8,
+                  "skills": ["SK004"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-6",
+          "stage_name": "火山喷发",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E024",
+                  "enemy_name": "火焰战士",
+                  "type": "NORMAL",
+                  "hp": 80,
+                  "atk": 16,
+                  "def": 7,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E024",
+                  "enemy_name": "火焰战士",
+                  "type": "NORMAL",
+                  "hp": 80,
+                  "atk": 16,
+                  "def": 7,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E023",
+                  "enemy_name": "火焰射手",
+                  "type": "NORMAL",
+                  "hp": 65,
+                  "atk": 19,
+                  "def": 4,
+                  "skills": ["SK006"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-7",
+          "stage_name": "火焰巫师",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E026",
+                  "enemy_name": "火焰巫师",
+                  "type": "NORMAL",
+                  "hp": 70,
+                  "atk": 22,
+                  "def": 4,
+                  "skills": ["SK001"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-8",
+          "stage_name": "火山深处",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E026",
+                  "enemy_name": "火焰巫师",
+                  "type": "NORMAL",
+                  "hp": 75,
+                  "atk": 23,
+                  "def": 4,
+                  "skills": ["SK001"],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E024",
+                  "enemy_name": "火焰战士",
+                  "type": "NORMAL",
+                  "hp": 85,
+                  "atk": 17,
+                  "def": 8,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-9",
+          "stage_name": "火焰精英",
+          "stage_type": "ELITE",
+          "max_rounds": 35,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E027",
+                  "enemy_name": "火焰精英战士",
+                  "type": "ELITE",
+                  "hp": 130,
+                  "atk": 21,
+                  "def": 9,
+                  "skills": ["SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "4-10",
+          "stage_name": "火焰领主",
+          "stage_type": "BOSS",
+          "max_rounds": 40,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "B004",
+                  "enemy_name": "火焰领主",
+                  "type": "BOSS",
+                  "hp": 390,
+                  "atk": 26,
+                  "def": 11,
+                  "skills": ["SK004", "SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": 5,
+      "chapter_name": "暗影深渊",
+      "environment_effect": null,
+      "stages": [
+        {
+          "stage_id": "5-1",
+          "stage_name": "深渊入口",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E028",
+                  "enemy_name": "暗影史莱姆",
+                  "type": "NORMAL",
+                  "hp": 70,
+                  "atk": 14,
+                  "def": 6,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-2",
+          "stage_name": "暗影小径",
+          "stage_type": "NORMAL",
+          "max_rounds": 20,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E028",
+                  "enemy_name": "暗影史莱姆",
+                  "type": "NORMAL",
+                  "hp": 75,
+                  "atk": 15,
+                  "def": 6,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E028",
+                  "enemy_name": "暗影史莱姆",
+                  "type": "NORMAL",
+                  "hp": 75,
+                  "atk": 15,
+                  "def": 6,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-3",
+          "stage_name": "暗影洞穴",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E029",
+                  "enemy_name": "暗影恶魔",
+                  "type": "NORMAL",
+                  "hp": 80,
+                  "atk": 16,
+                  "def": 7,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E030",
+                  "enemy_name": "暗影射手",
+                  "type": "NORMAL",
+                  "hp": 65,
+                  "atk": 19,
+                  "def": 5,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E031",
+                  "enemy_name": "暗影战士",
+                  "type": "NORMAL",
+                  "hp": 90,
+                  "atk": 17,
+                  "def": 8,
+                  "skills": [],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-4",
+          "stage_name": "暗影营地",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E031",
+                  "enemy_name": "暗影战士",
+                  "type": "NORMAL",
+                  "hp": 85,
+                  "atk": 17,
+                  "def": 8,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E030",
+                  "enemy_name": "暗影射手",
+                  "type": "NORMAL",
+                  "hp": 70,
+                  "atk": 20,
+                  "def": 5,
+                  "skills": ["SK006"],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-5",
+          "stage_name": "暗影遗迹",
+          "stage_type": "NORMAL",
+          "max_rounds": 25,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E032",
+                  "enemy_name": "暗影队长",
+                  "type": "ELITE",
+                  "hp": 120,
+                  "atk": 20,
+                  "def": 9,
+                  "skills": ["SK004"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-6",
+          "stage_name": "暗影迷雾",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E031",
+                  "enemy_name": "暗影战士",
+                  "type": "NORMAL",
+                  "hp": 90,
+                  "atk": 18,
+                  "def": 8,
+                  "skills": [],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E031",
+                  "enemy_name": "暗影战士",
+                  "type": "NORMAL",
+                  "hp": 90,
+                  "atk": 18,
+                  "def": 8,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            },
+            {
+              "wave_number": 2,
+              "enemies": [
+                {
+                  "enemy_id": "E030",
+                  "enemy_name": "暗影射手",
+                  "type": "NORMAL",
+                  "hp": 75,
+                  "atk": 21,
+                  "def": 5,
+                  "skills": ["SK006"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-7",
+          "stage_name": "暗影巫师",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E033",
+                  "enemy_name": "暗影巫师",
+                  "type": "NORMAL",
+                  "hp": 80,
+                  "atk": 24,
+                  "def": 5,
+                  "skills": ["SK001"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-8",
+          "stage_name": "深渊深处",
+          "stage_type": "NORMAL",
+          "max_rounds": 30,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E033",
+                  "enemy_name": "暗影巫师",
+                  "type": "NORMAL",
+                  "hp": 85,
+                  "atk": 25,
+                  "def": 5,
+                  "skills": ["SK001"],
+                  "position": 0
+                },
+                {
+                  "enemy_id": "E031",
+                  "enemy_name": "暗影战士",
+                  "type": "NORMAL",
+                  "hp": 95,
+                  "atk": 19,
+                  "def": 9,
+                  "skills": [],
+                  "position": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-9",
+          "stage_name": "暗影精英",
+          "stage_type": "ELITE",
+          "max_rounds": 35,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "E034",
+                  "enemy_name": "暗影精英战士",
+                  "type": "ELITE",
+                  "hp": 140,
+                  "atk": 23,
+                  "def": 10,
+                  "skills": ["SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage_id": "5-10",
+          "stage_name": "暗影领主",
+          "stage_type": "BOSS",
+          "max_rounds": 40,
+          "waves": [
+            {
+              "wave_number": 1,
+              "enemies": [
+                {
+                  "enemy_id": "B005",
+                  "enemy_name": "暗影领主",
+                  "type": "BOSS",
+                  "hp": 420,
+                  "atk": 28,
+                  "def": 12,
+                  "skills": ["SK004", "SK005", "SK007"],
+                  "position": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
