@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="英雄摇一摇 - 基于Phaser 3的H5小游戏">
+    <meta name="keywords" content="游戏,Phaser,TypeScript,Vite,H5">
+    <meta name="author" content="YaoyaoHero Team">
+    <meta name="theme-color" content="#1a1a2e">
+    <title>英雄摇一摇</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #1a1a2e;
+            font-family: 'Microsoft YaHei', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        #game-container {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        canvas {
+            display: block;
+            max-width: 100%;
+            max-height: 100%;
+        }
+        
+        /* 加载提示 */
+        #loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #ffffff;
+            font-size: 24px;
+            z-index: 1000;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        
+        #loading.hidden {
+            opacity: 0;
+        }
+    </style>
+  <script type="module" crossorigin src="/assets/js/index-D2XZDrV8.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/js/vendor-phaser-m-zbJ2tx.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/types-Cuj7Rsfm.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/config-Cjeo-OLv.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/utils-Cc4AgqCc.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/manager-audio-BoKbv3ZW.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/manager-event-CHlT3gG0.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/manager-scene-NRDAjxyg.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/manager-asset-BOBTbO4d.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/scene-base-CJGsXtoY.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/scene-boot-B5nAurhp.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-base-DGrzunTM.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/scene-menu-DhcDfjbs.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-battle-fsm-BrmWpoq8.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-dice-YYYmLBDS.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-roll-N_jGn72f.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-damage-BnRTD5nw.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-wave-D7EjOe_M.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-ai-Bgnr6Bd3.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-settlement-jAqixqMJ.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-material-D5Te5wqd.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-enchant-CuNxcXb7.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-progression-C5RL4w-O.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-shield-B9k8CBuW.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-economy-CQHTaDax.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-environment-C3x5E-hA.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/system-battle-utility-C3wHgTGd.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/scene-battle-DNN1QDU7.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/scene-talent-Wv2YVr5i.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/manager-language-BlJCgE42.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/scene-settings-AjWPN7Oo.js">
+  <link rel="modulepreload" crossorigin href="/assets/js/scene-transition-DwKo54R5.js">
+</head>
+<body>
+    <div id="game-container">
+        <div id="loading">加载中...</div>
+    </div>
+</body>
+</html>

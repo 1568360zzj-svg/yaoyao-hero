@@ -1,0 +1,494 @@
+{
+  "priorityAssets": [
+    {
+      "key": "ui_title_logo",
+      "path": "assets/images/ui/title_logo.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "ui_btn_blue",
+      "path": "assets/images/ui/btn_blue.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "ui_btn_red",
+      "path": "assets/images/ui/btn_red.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "ui_btn_gray",
+      "path": "assets/images/ui/btn_gray.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "ui_popup_bg",
+      "path": "assets/images/ui/popup_bg.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "ui_hp_bar_green",
+      "path": "assets/images/ui/hp_bar_green.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "ui_hp_bar_red",
+      "path": "assets/images/ui/hp_bar_red.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "ui_dice_glow_yellow",
+      "path": "assets/images/ui/dice_glow_yellow.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "ui_player_avatar",
+      "path": "assets/images/ui/player_avatar.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "dice_face_1",
+      "path": "assets/images/dice/dice_face_1.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "dice_face_2",
+      "path": "assets/images/dice/dice_face_2.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "dice_face_3",
+      "path": "assets/images/dice/dice_face_3.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "dice_face_4",
+      "path": "assets/images/dice/dice_face_4.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "dice_face_5",
+      "path": "assets/images/dice/dice_face_5.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "dice_face_6",
+      "path": "assets/images/dice/dice_face_6.png",
+      "type": "IMAGE",
+      "isPriority": true
+    },
+    {
+      "key": "bgm_menu",
+      "path": "assets/audio/bgm/menu.mp3",
+      "type": "AUDIO",
+      "isPriority": true
+    },
+    {
+      "key": "bgm_battle_normal",
+      "path": "assets/audio/bgm/battle_normal.mp3",
+      "type": "AUDIO",
+      "isPriority": true
+    },
+    {
+      "key": "bgm_battle_boss",
+      "path": "assets/audio/bgm/battle_boss.mp3",
+      "type": "AUDIO",
+      "isPriority": true
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "MenuScene",
+      "assets": [
+        {
+          "key": "bg_menu",
+          "path": "assets/images/backgrounds/menu_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_stage_btn_bg_normal",
+          "path": "assets/images/ui/stage_btn_normal.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_stage_btn_bg_locked",
+          "path": "assets/images/ui/stage_btn_locked.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_stage_btn_bg_cleared",
+          "path": "assets/images/ui/stage_btn_cleared.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_lock_icon",
+          "path": "assets/images/ui/lock_icon.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_tag_elite",
+          "path": "assets/images/ui/tag_elite.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_tag_boss",
+          "path": "assets/images/ui/tag_boss.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_help_btn",
+          "path": "assets/images/ui/help_btn.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "sfx_btn_click",
+          "path": "assets/audio/sfx/btn_click.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_stage_locked",
+          "path": "assets/audio/sfx/stage_locked.mp3",
+          "type": "AUDIO"
+        }
+      ]
+    },
+    {
+      "scene": "BattleScene",
+      "assets": [
+        {
+          "key": "bg_chapter_1",
+          "path": "assets/images/backgrounds/chapter_1_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "bg_chapter_2",
+          "path": "assets/images/backgrounds/chapter_2_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "bg_chapter_3",
+          "path": "assets/images/backgrounds/chapter_3_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "bg_chapter_4",
+          "path": "assets/images/backgrounds/chapter_4_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "bg_chapter_5",
+          "path": "assets/images/backgrounds/chapter_5_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_exit_btn",
+          "path": "assets/images/ui/exit_btn.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_enemy_select_frame",
+          "path": "assets/images/ui/enemy_select_frame.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_dice_curse_icon",
+          "path": "assets/images/ui/dice_curse_icon.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_screen_red_flash",
+          "path": "assets/images/ui/screen_red_flash.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_screen_dark_overlay",
+          "path": "assets/images/ui/screen_dark_overlay.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_victory_glow",
+          "path": "assets/images/ui/victory_glow.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_slime",
+          "path": "assets/images/enemies/slime.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_goblin",
+          "path": "assets/images/enemies/goblin.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_goblin_archer",
+          "path": "assets/images/enemies/goblin_archer.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_mushroom_small",
+          "path": "assets/images/enemies/mushroom_small.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_mushroom_poison",
+          "path": "assets/images/enemies/mushroom_poison.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_mushroom_big",
+          "path": "assets/images/enemies/mushroom_big.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_skeleton",
+          "path": "assets/images/enemies/skeleton.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_skeleton_archer",
+          "path": "assets/images/enemies/skeleton_archer.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_skeleton_knight",
+          "path": "assets/images/enemies/skeleton_knight.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_wolf",
+          "path": "assets/images/enemies/wolf.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_werewolf_elite",
+          "path": "assets/images/enemies/werewolf_elite.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_dragon_lizard",
+          "path": "assets/images/enemies/dragon_lizard.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_fire_sprite",
+          "path": "assets/images/enemies/fire_sprite.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "enemy_dragon_boss",
+          "path": "assets/images/enemies/dragon_boss.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "sfx_dice_roll",
+          "path": "assets/audio/sfx/dice_roll.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_dice_land",
+          "path": "assets/audio/sfx/dice_land.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_dice_reroll",
+          "path": "assets/audio/sfx/dice_reroll.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_dice_select",
+          "path": "assets/audio/sfx/dice_select.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_attack_hit",
+          "path": "assets/audio/sfx/attack_hit.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_enemy_die",
+          "path": "assets/audio/sfx/enemy_die.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_player_hit",
+          "path": "assets/audio/sfx/player_hit.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_boss_rage",
+          "path": "assets/audio/sfx/boss_rage.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_boss_breath",
+          "path": "assets/audio/sfx/boss_breath.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_curse_cast",
+          "path": "assets/audio/sfx/curse_cast.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_heal",
+          "path": "assets/audio/sfx/heal.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_victory",
+          "path": "assets/audio/sfx/victory.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_defeat",
+          "path": "assets/audio/sfx/defeat.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_wave_announce",
+          "path": "assets/audio/sfx/wave_announce.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_pattern_pair",
+          "path": "assets/audio/sfx/pattern_pair.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_pattern_triple",
+          "path": "assets/audio/sfx/pattern_triple.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_pattern_straight",
+          "path": "assets/audio/sfx/pattern_straight.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_pattern_allsix",
+          "path": "assets/audio/sfx/pattern_allsix.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_pattern_allone",
+          "path": "assets/audio/sfx/pattern_allone.mp3",
+          "type": "AUDIO"
+        }
+      ]
+    },
+    {
+      "scene": "TalentScene",
+      "assets": [
+        {
+          "key": "ui_talent_node_locked",
+          "path": "assets/images/ui/talent_node_locked.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_talent_node_available",
+          "path": "assets/images/ui/talent_node_available.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_talent_node_unlocked",
+          "path": "assets/images/ui/talent_node_unlocked.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_talent_line_inactive",
+          "path": "assets/images/ui/talent_line_inactive.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_talent_line_active",
+          "path": "assets/images/ui/talent_line_active.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_talent_tab_fortune",
+          "path": "assets/images/ui/talent_tab_fortune.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_talent_tab_combat",
+          "path": "assets/images/ui/talent_tab_combat.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_talent_tab_material",
+          "path": "assets/images/ui/talent_tab_material.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_talent_bg",
+          "path": "assets/images/ui/talent_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_icon_gold",
+          "path": "assets/images/ui/icon_gold.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_icon_gem",
+          "path": "assets/images/ui/icon_gem.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "bgm_talent",
+          "path": "assets/audio/bgm/talent.mp3",
+          "type": "AUDIO"
+        },
+        {
+          "key": "sfx_talent_unlock",
+          "path": "assets/audio/sfx/talent_unlock.mp3",
+          "type": "AUDIO"
+        }
+      ]
+    },
+    {
+      "scene": "SettingsScene",
+      "assets": [
+        {
+          "key": "ui_settings_bg",
+          "path": "assets/images/ui/settings_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_slider_bg",
+          "path": "assets/images/ui/slider_bg.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_slider_handle",
+          "path": "assets/images/ui/slider_handle.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_toggle_on",
+          "path": "assets/images/ui/toggle_on.png",
+          "type": "IMAGE"
+        },
+        {
+          "key": "ui_toggle_off",
+          "path": "assets/images/ui/toggle_off.png",
+          "type": "IMAGE"
+        }
+      ]
+    }
+  ]
+}
